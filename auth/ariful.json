@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "ARPCredentialId",
+      "value": "333",
+      "domain": "admin-test.alpineraceday.com",
+      "path": "/",
+      "expires": 1817029468.974136,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
